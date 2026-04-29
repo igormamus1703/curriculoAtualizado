@@ -1,0 +1,37 @@
+# Configuração do build no Netlify.
+# Versionar esse arquivo é melhor do que configurar pela UI:
+# o build fica reprodutível e você não depende do dashboard.
+
+[build]
+  command   = "npm run build"
+  publish   = "build"
+
+[build.environment]
+  # Use a mesma versão de Node que você usa local (Node 18+ funciona com CRA 5)
+  NODE_VERSION       = "20"
+  # Silencia warnings de source map de libs terceiras (dompurify dentro do jspdf)
+  GENERATE_SOURCEMAP = "false"
+  # Não trate warnings do CRA como erros no CI
+  CI                 = "false"
+
+# Cache de longa duração para assets imutáveis (CRA gera hashes nos nomes).
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Headers de segurança básicos.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options        = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy        = "strict-origin-when-cross-origin"
+
+# Single Page App: tudo que não bater num arquivo redireciona para index.html.
+# (Não tem efeito prático aqui porque o site é uma página só com âncoras,
+#  mas previne 404 em qualquer rota inválida que alguém digite.)
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
