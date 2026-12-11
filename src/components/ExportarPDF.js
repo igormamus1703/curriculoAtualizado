@@ -20,13 +20,13 @@ const CONTENT = {
     location: "Curitiba, Paraná, Brasil",
     summaryLabel: "PERFIL PROFISSIONAL",
     summary:
-      "Estudante de Ciência da Computação na PUCPR com experiência prática em desenvolvimento backend, especializado na construção de APIs RESTful utilizando Java, Spring Boot e PostgreSQL. Atuo com metodologias ágeis, tenho facilidade para colaborar em equipe e busco constantemente aprimorar minhas habilidades técnicas, aplicando boas práticas de desenvolvimento para entregar soluções eficientes e escaláveis.",
+      "Bacharel em Ciência da Computação pela PUCPR, com experiência prática em desenvolvimento backend, especializado na construção de APIs RESTful utilizando Java, Spring Boot e PostgreSQL. Atuo com metodologias ágeis, tenho facilidade para colaborar em equipe e busco constantemente aprimorar minhas habilidades técnicas, aplicando boas práticas de desenvolvimento para entregar soluções eficientes e escaláveis.",
     educationLabel: "FORMAÇÃO ACADÊMICA",
     education: [
       {
         degree: "Bacharelado em Ciência da Computação",
         institution:
-          "Pontifícia Universidade Católica do Paraná (PUCPR)  ·  2023 – 2026 (em andamento)",
+          "Pontifícia Universidade Católica do Paraná (PUCPR)  ·  2023 – 2026",
       },
       {
         degree: "Ensino Médio Completo",
@@ -81,13 +81,13 @@ const CONTENT = {
     location: "Curitiba, Paraná, Brazil",
     summaryLabel: "PROFESSIONAL SUMMARY",
     summary:
-      "Computer Science student at PUCPR with hands-on experience in backend development, focused on building RESTful APIs using Java, Spring Boot, and PostgreSQL. Familiar with agile methodologies, collaborative by nature, and constantly improving technical skills by applying development best practices to deliver efficient and scalable solutions.",
+      "Computer Science graduate from PUCPR with hands-on experience in backend development, focused on building RESTful APIs using Java, Spring Boot, and PostgreSQL. Familiar with agile methodologies, collaborative by nature, and constantly improving technical skills by applying development best practices to deliver efficient and scalable solutions.",
     educationLabel: "EDUCATION",
     education: [
       {
         degree: "Bachelor's Degree in Computer Science",
         institution:
-          "Pontifical Catholic University of Paraná (PUCPR)  ·  2023 – 2026 (in progress)",
+          "Pontifical Catholic University of Paraná (PUCPR)  ·  2023 – 2026",
       },
       {
         degree: "High School Diploma",

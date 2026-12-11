@@ -18,7 +18,7 @@ const recursos = {
         roleLine2: "Developer.",
         subtitle: "Computer Science · PUCPR",
         description:
-          "Computer Science student at PUCPR with hands-on experience in backend development, focused on building RESTful APIs with Java, Spring Boot, and PostgreSQL. I work well in teams, apply development best practices, and am always eager to learn.",
+          "Computer Science graduate from PUCPR with hands-on experience in backend development, focused on building RESTful APIs with Java, Spring Boot, and PostgreSQL. I work well in teams, apply development best practices, and am always eager to learn.",
         contact: "Get in touch",
         viewWork: "Scroll to work",
       },
@@ -57,7 +57,7 @@ const recursos = {
       education: {
         degree1: "Bachelor's Degree in Computer Science",
         institution1:
-          "Pontifical Catholic University of Paraná (PUCPR) · 2023 – 2026 (in progress)",
+          "Pontifical Catholic University of Paraná (PUCPR) · 2023 – 2026",
         degree2: "High School Diploma",
         institution2: "Military Police School of Paraná · 2018 – 2020",
       },
@@ -104,7 +104,7 @@ const recursos = {
         roleLine2: "Backend.",
         subtitle: "Ciência da Computação · PUCPR",
         description:
-          "Estudante de Ciência da Computação na PUCPR com experiência prática em desenvolvimento backend, focado na construção de APIs RESTful com Java, Spring Boot e PostgreSQL. Trabalho bem em equipe, aplico boas práticas de desenvolvimento e estou sempre em busca de aprender.",
+          "Bacharel em Ciência da Computação pela PUCPR, com experiência prática em desenvolvimento backend, focado na construção de APIs RESTful com Java, Spring Boot e PostgreSQL. Trabalho bem em equipe, aplico boas práticas de desenvolvimento e estou sempre em busca de aprender.",
         contact: "Entre em contato",
         viewWork: "Ver trabalhos",
       },
@@ -143,7 +143,7 @@ const recursos = {
       education: {
         degree1: "Bacharelado em Ciência da Computação",
         institution1:
-          "Pontifícia Universidade Católica do Paraná (PUCPR) · 2023 – 2026 (em andamento)",
+          "Pontifícia Universidade Católica do Paraná (PUCPR) · 2023 – 2026",
         degree2: "Ensino Médio Completo",
         institution2: "Colégio da Polícia Militar do Paraná · 2018 – 2020",
       },
